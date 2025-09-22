@@ -1,0 +1,46 @@
+<html>
+
+<head>
+    <title>Swipe and Text Editor</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="images/img1.jpg" alt="Image 1">
+                <div class="text-box" contenteditable="true">Text 1</div>
+            </div>
+            <div class="swiper-slide">
+                <img src="images/img2.jpg" alt="Image 2">
+                <div class="text-box" contenteditable="true">Text 2</div>
+            </div>
+            <div class="swiper-slide">
+                <img src="images/img3.jpg" alt="Image 3">
+                <div class="text-box" contenteditable="true">Text 3</div>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+
+    <div class="controls">
+        <select id="family">
+            <option>Arial</option>
+            <option>Times New Roman</option>
+            <option>Courier New</option>
+        </select>
+        <input type="number" id="size" placeholder="Size">
+        <input type="color" id="color">
+        <button id="add">Add Text</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

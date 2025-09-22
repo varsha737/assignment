@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+}
+
+.swiper {
+    width: 360px;
+    height: 640px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.swiper-slide {
+    position: relative;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-box {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    color: black;
+    font-size: 20px;
+    cursor: move;
+}
+
+.controls {
+    margin: 10px;
+}
